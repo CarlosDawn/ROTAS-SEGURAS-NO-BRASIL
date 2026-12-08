@@ -34,7 +34,7 @@ if len(sys.argv) > 1 and not sys.argv[1].startswith("-") and sys.argv[1].lower()
     ARQUIVO = sys.argv[1]
 ARQUIVO = (Path(ARQUIVO) if Path(ARQUIVO).is_absolute() else BASE_DIR / ARQUIVO).as_posix()
 
-PASTA = BASE_DIR / "saida"
+PASTA = BASE_DIR / "graficos_resultantes"
 (PASTA / "graficos").mkdir(parents=True, exist_ok=True)
 #(PASTA / "tabelas").mkdir(parents=True, exist_ok=True)
 
